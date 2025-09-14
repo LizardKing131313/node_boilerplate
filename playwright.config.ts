@@ -11,5 +11,11 @@ export default defineConfig({
     url: "http://127.0.0.1:3000/health",
     reuseExistingServer: !process.env.CI,
     timeout: 30_000,
+    env: {
+      NODE_ENV: "test",
+      ENABLE_SWAGGER_UI: "0",
+      PORT: "3000",
+      HOST: "0.0.0.0",
+    },
   },
 });

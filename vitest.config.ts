@@ -4,6 +4,7 @@ export default defineConfig({
   test: {
     include: ["tests/**/*.test.ts"],
     environment: "node",
+    env: { NODE_ENV: "test" },
     coverage: {
       provider: "v8",
       all: true,

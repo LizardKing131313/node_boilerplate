@@ -9,5 +9,6 @@ describe("health endpoint", () => {
     expect(res.statusCode).toBe(200);
     const body = res.json() as { ok: boolean };
     expect(body.ok).toBe(true);
+    await app.close();
   });
 });
