@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# builds
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# env
+.env
+.env.local
+
+.idea
